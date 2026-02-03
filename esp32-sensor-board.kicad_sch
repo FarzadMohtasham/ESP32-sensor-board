@@ -1,0 +1,17 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "529bf716-6c7b-4b7f-be9c-868704c3da90")
+	(paper "A4")
+	(title_block
+		(title "ESP32 sensor board - Root")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
