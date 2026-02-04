@@ -3744,7 +3744,7 @@
 		)
 		(uuid "1472d7c4-b398-4e18-928a-1e05da464ea8")
 	)
-	(text_box "dsfdf"
+	(text_box "Lipo Battrey Charger"
 		(exclude_from_sim no)
 		(at 171.45 16.51 0)
 		(size 104.14 77.47)
@@ -4402,6 +4402,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 67.31) (xy 200.66 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d64a37f-79e6-48bb-aa0f-9107037ba918")
+	)
+	(wire
+		(pts
 			(xy 205.74 125.73) (xy 210.82 125.73)
 		)
 		(stroke
@@ -4830,6 +4840,26 @@
 		)
 		(uuid "082ab4b7-fb94-4556-a14e-6629bc410436")
 	)
+	(label "CHARGING"
+		(at 264.16 57.15 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b0158dd-00f6-47b8-9e16-ed8f3928d850")
+	)
+	(label "CHARGING_PWR_GOOD"
+		(at 252.73 62.23 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2513939f-63e5-4dd1-8df6-19dbd26161bd")
+	)
 	(label "USB_DP"
 		(at 49.53 39.37 180)
 		(effects
@@ -4861,6 +4891,16 @@
 		(uuid "639f5a83-cc40-4891-b04e-a19604b215e9")
 	)
 	(label "+5V_USB"
+		(at 194.31 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a33d1cf-f328-4e21-8c48-c4666beca554")
+	)
+	(label "+5V_USB"
 		(at 133.35 34.29 0)
 		(effects
 			(font
@@ -4869,6 +4909,16 @@
 			(justify left bottom)
 		)
 		(uuid "6b053416-cc73-44cf-8b8a-0f593bafc4a5")
+	)
+	(label "CHARGING_PWR_GOOD"
+		(at 238.76 64.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "714a4b00-2703-4f63-8f0f-9e59340902eb")
 	)
 	(label "VBAT"
 		(at 60.96 138.43 0)
@@ -5800,7 +5850,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_0805"
+		(property "Value" "470"
 			(at 255.27 69.8499 0)
 			(effects
 				(font
@@ -5923,7 +5973,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-LED:LED_Red_1206")
-		(at 241.3 80.01 90)
+		(at 264.16 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5932,7 +5982,7 @@
 		(fields_autoplaced yes)
 		(uuid "409e7188-e352-4702-89a5-835fd1ae0e1e")
 		(property "Reference" "D1"
-			(at 243.84 78.6764 90)
+			(at 266.7 78.6764 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5941,7 +5991,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 243.84 81.2164 90)
+			(at 266.7 81.2164 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5950,7 +6000,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-LED:LED_1206_3216Metric_Red"
-			(at 248.92 80.01 0)
+			(at 271.78 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5959,7 +6009,7 @@
 			)
 		)
 		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0149/LTST-C150KRKT.pdf"
-			(at 251.46 80.01 0)
+			(at 274.32 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5968,7 +6018,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 254 80.01 0)
+			(at 276.86 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5977,7 +6027,7 @@
 			)
 		)
 		(property "PROD_ID" "DIO-09912"
-			(at 246.38 80.01 0)
+			(at 269.24 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6443,7 +6493,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_0805"
+		(property "Value" "470"
 			(at 243.84 69.8499 0)
 			(effects
 				(font
@@ -7504,7 +7554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_0805"
+		(property "Value" "20k"
 			(at 182.88 44.4499 0)
 			(effects
 				(font
@@ -7694,7 +7744,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-LED:LED_Blue_1206")
-		(at 264.16 80.01 90)
+		(at 241.3 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7703,7 +7753,7 @@
 		(fields_autoplaced yes)
 		(uuid "85aa07f5-4394-4e0b-ad5b-205c9ad3e01a")
 		(property "Reference" "D3"
-			(at 266.7 78.6764 90)
+			(at 243.84 78.6764 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7712,7 +7762,7 @@
 			)
 		)
 		(property "Value" "Blue"
-			(at 266.7 81.2164 90)
+			(at 243.84 81.2164 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7721,7 +7771,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-LED:LED_1206_3216Metric_Blue"
-			(at 269.24 80.01 0)
+			(at 246.38 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7730,7 +7780,7 @@
 			)
 		)
 		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2000-026/LTST-C150TBKT(0630).pdf"
-			(at 274.32 80.01 0)
+			(at 251.46 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7739,7 +7789,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 276.86 80.01 0)
+			(at 254 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7748,7 +7798,7 @@
 			)
 		)
 		(property "PROD_ID" "DIO-09911"
-			(at 271.78 80.01 0)
+			(at 248.92 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8339,7 +8389,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_0805"
+		(property "Value" "470"
 			(at 266.7 69.8499 0)
 			(effects
 				(font
