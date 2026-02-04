@@ -612,6 +612,10 @@
     [
       "529bf716-6c7b-4b7f-be9c-868704c3da90",
       "Root"
+    ],
+    [
+      "7e5d05d0-92b8-4294-ae14-ca5bb07f2e24",
+      "ESP32-C3-02"
     ]
   ],
   "text_variables": {}
