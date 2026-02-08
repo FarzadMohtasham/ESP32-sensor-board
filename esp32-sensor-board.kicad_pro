@@ -616,6 +616,14 @@
     [
       "7e5d05d0-92b8-4294-ae14-ca5bb07f2e24",
       "ESP32-C3-02"
+    ],
+    [
+      "eb35c4ce-5546-478b-82b4-444326dd6d19",
+      "Sensors"
+    ],
+    [
+      "ed890662-58fa-47cb-a8de-2b346919d99f",
+      "User Interface"
     ]
   ],
   "text_variables": {}
